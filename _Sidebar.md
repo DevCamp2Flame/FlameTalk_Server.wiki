@@ -1,8 +1,9 @@
 - 인증(Authentication)
 
-    - [프로필 생성](https://github.com/DevCamp2Flame/FlameTalk_Server/wiki/프로필-생성)
-    - [프로필 조회](https://github.com/DevCamp2Flame/FlameTalk_Server/wiki/프로필-조회)
-    - [프로필 수정](https://github.com/DevCamp2Flame/FlameTalk_Server/wiki/프로필-수정)
+    - [회원가입](https://github.com/DevCamp2Flame/FlameTalk_Server/wiki/회원가입)
+    - [로그인](https://github.com/DevCamp2Flame/FlameTalk_Server/wiki/로그인)
+    - [탈퇴](https://github.com/DevCamp2Flame/FlameTalk_Server/wiki/탈퇴)
+    - [토큰 재발급](https://github.com/DevCamp2Flame/FlameTalk_Server/wiki/토큰 재발급)
 
 - 멤버십(Membership)
 
