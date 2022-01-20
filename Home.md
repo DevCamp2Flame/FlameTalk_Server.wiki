@@ -5,7 +5,7 @@ BASE URL
 http://어쩌구저쩌구
 --------------
 # 인증(Authentication)
-### [✔️회원가입]()
+### [✔️회원가입](https://github.com/DevCamp2Flame/FlameTalk_Server/wiki/회원가입)
 ### [✔️로그인]()
 ### [✔️탈퇴]()
 ### [✔️토큰 재발급]()
