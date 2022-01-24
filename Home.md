@@ -9,6 +9,7 @@ http://어쩌구저쩌구
 ### [✔️로그인](https://github.com/DevCamp2Flame/FlameTalk_Server/wiki/로그인)
 ### [✔️탈퇴](https://github.com/DevCamp2Flame/FlameTalk_Server/wiki/탈퇴)
 ### [✔️토큰 재발급](https://github.com/DevCamp2Flame/FlameTalk_Server/wiki/토큰-재발급)
+### [✔️이메일 확인 API](https://github.com/DevCamp2Flame/FlameTalk_Server/wiki/이메일-확인-API)
 
 ---------------------- 
 # 멤버십(Membership)
