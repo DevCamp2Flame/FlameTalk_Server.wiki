@@ -1,4 +1,4 @@
-# User email check API
+# Email check API
 
 # Request
 ## Method
