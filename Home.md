@@ -11,6 +11,10 @@ http://어쩌구저쩌구
 ### [✔️토큰 재발급](https://github.com/DevCamp2Flame/FlameTalk_Server/wiki/토큰-재발급)
 ### [✔️이메일 확인 API](https://github.com/DevCamp2Flame/FlameTalk_Server/wiki/이메일-확인-API)
 
+--------------
+# 채팅(Chat)
+### [✔️채팅방 생성](https://github.com/DevCamp2Flame/FlameTalk_Server/wiki/채팅방-생성)
+
 ---------------------- 
 # 멤버십(Membership)
 ### [✔️프로필 생성](https://github.com/DevCamp2Flame/FlameTalk_Server/wiki/프로필-생성)
