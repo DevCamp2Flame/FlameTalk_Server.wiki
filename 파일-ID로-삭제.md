@@ -1,4 +1,4 @@
-# File delete API
+# File delete by id API
 
 # Request
 ## Method
