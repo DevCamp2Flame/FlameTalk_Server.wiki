@@ -34,7 +34,7 @@ http://어쩌구저쩌구
 ## 피드
 ### [✔️피드 사진 공개 설정](https://github.com/DevCamp2Flame/FlameTalk_Server/wiki/피드-사진-공개-설정)
 ### [✔️피드 사진 삭제](https://github.com/DevCamp2Flame/FlameTalk_Server/wiki/피드-사진-삭제)
-### [✔️피드 리스트 조회](https://github.com/DevCamp2Flame/FlameTalk_Server/wiki/피드-리스트-조회)
+### [✔️피드 조회](https://github.com/DevCamp2Flame/FlameTalk_Server/wiki/피드-리스트-조회)
 
 ---------------------- 
 # 파일(File)
