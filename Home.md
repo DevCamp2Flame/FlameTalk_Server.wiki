@@ -23,6 +23,7 @@ http://어쩌구저쩌구
 ### [✔️프로필 조회](https://github.com/DevCamp2Flame/FlameTalk_Server/wiki/프로필-조회)
 ### [✔️프로필 리스트 조회](https://github.com/DevCamp2Flame/FlameTalk_Server/wiki/프로필-리스트-조회)
 ### [✔️프로필 수정](https://github.com/DevCamp2Flame/FlameTalk_Server/wiki/프로필-수정)
+### [✔️프로필 삭제](https://github.com/DevCamp2Flame/FlameTalk_Server/wiki/프로필-삭제)
 
 ## 오픈 프로필
 ### [✔️오픈 프로필 생성](https://github.com/DevCamp2Flame/FlameTalk_Server/wiki/오픈-프로필-생성)
