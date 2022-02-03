@@ -13,7 +13,7 @@
 |Content-Type| application/json |
 |token | {token} | access token값 |
 
-## Body
+## Query Parameter
 | Field | Type | Description |
 |:-------|:----------|:-----|
 | fileUrl | String | 파일 url |
