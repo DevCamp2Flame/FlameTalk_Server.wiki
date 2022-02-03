@@ -42,19 +42,16 @@ http://localhost:8080/api/auth/check?email=6@gmail.com
 ```
 
 ## Error Code
-| Code | Error Messsage |
-|:-------|:----------|
-| 400 | Bad Request |
-| 409 | DUPLICATE_PHONE_NUMBER |
-| 500 | Server Error |
+|HttpStatus | status | Error Messsage |
+|:-------|:-------|:----------|
+| 200 | 409 | DUPLICATE_EMAIL |
+| 500 | 500 | Server Error |
 
 #### FAIL example
 ```json
 {
-  "timestamp": "2022-01-24T18:31:35.4089697",
-  "status": 409,
-  "error": "CONFLICT",
-  "code": "DUPLICATE_EMAIL",
-  "message": "이미 가입된 이메일입니다."
+"status": 409,
+"message": "이미 가입된 이메일입니다.",
+"data": false
 }
 ```
