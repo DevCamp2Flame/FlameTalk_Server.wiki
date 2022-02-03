@@ -55,3 +55,12 @@ http://localhost:8080/api/auth/check?email=6@gmail.com
   "data": false
 }
 ```
+```json
+{
+  "timestamp": "2022-02-03T11:33:41.5330191",
+  "status": 500,
+  "error": "SERVER_ERROR",
+  "code": "INTERNAL_SERVER_ERROR",
+  "message": "서버 오류입니다."
+}
+```
