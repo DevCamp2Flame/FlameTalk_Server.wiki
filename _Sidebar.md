@@ -6,13 +6,15 @@
     - [토큰 재발급](https://github.com/DevCamp2Flame/FlameTalk_Server/wiki/토큰-재발급)
     - [이메일 확인 API](https://github.com/DevCamp2Flame/FlameTalk_Server/wiki/이메일-확인-API)
 
-- 멤버십(Membership)
+- 멤버십(Membership) - 프로필
 
     - [프로필 생성](https://github.com/DevCamp2Flame/FlameTalk_Server/wiki/프로필-생성)
     - [프로필 조회](https://github.com/DevCamp2Flame/FlameTalk_Server/wiki/프로필-조회)
     - [프로필 수정](https://github.com/DevCamp2Flame/FlameTalk_Server/wiki/프로필-수정)
     - [프로필 삭제](https://github.com/DevCamp2Flame/FlameTalk_Server/wiki/프로필-삭제)
     - [프로필 리스트 조회](https://github.com/DevCamp2Flame/FlameTalk_Server/wiki/프로필-리스트-조회)
+
+- 멤버십(Membership) - 피드
 
     - [피드 리스트 조회](https://github.com/DevCamp2Flame/FlameTalk_Server/wiki/피드-리스트-조회)
     - [피드 사진 삭제](https://github.com/DevCamp2Flame/FlameTalk_Server/wiki/피드-사진-삭제)
