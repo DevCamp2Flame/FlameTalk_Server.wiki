@@ -50,8 +50,8 @@ http://localhost:8080/api/auth/check?email=6@gmail.com
 #### FAIL example
 ```json
 {
-"status": 409,
-"message": "이미 가입된 이메일입니다.",
-"data": false
+  "status": 409,
+  "message": "이미 가입된 이메일입니다.",
+  "data": false
 }
 ```
