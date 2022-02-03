@@ -18,15 +18,18 @@ http://어쩌구저쩌구
 
 ---------------------- 
 # 멤버십(Membership)
+## 프로필
 ### [✔️프로필 생성](https://github.com/DevCamp2Flame/FlameTalk_Server/wiki/프로필-생성)
 ### [✔️프로필 조회](https://github.com/DevCamp2Flame/FlameTalk_Server/wiki/프로필-조회)
 ### [✔️프로필 리스트 조회](https://github.com/DevCamp2Flame/FlameTalk_Server/wiki/프로필-리스트-조회)
 ### [✔️프로필 수정](https://github.com/DevCamp2Flame/FlameTalk_Server/wiki/프로필-수정)
+## 오픈 프로필
 ### [✔️오픈 프로필 생성](https://github.com/DevCamp2Flame/FlameTalk_Server/wiki/오픈-프로필-생성)
 ### [✔️오픈 프로필 조회](https://github.com/DevCamp2Flame/FlameTalk_Server/wiki/오픈-프로필-조회)
 ### [✔️오픈 프로필 리스트 조회](https://github.com/DevCamp2Flame/FlameTalk_Server/wiki/오픈-프로필-리스트-조회)
 ### [✔️오픈 프로필 수정](https://github.com/DevCamp2Flame/FlameTalk_Server/wiki/오픈-프로필-수정)
 ### [✔️오픈 프로필 삭제](https://github.com/DevCamp2Flame/FlameTalk_Server/wiki/오픈-프로필-삭제)
+## 피드
 ### [✔️피드 사진 공개 설정](https://github.com/DevCamp2Flame/FlameTalk_Server/wiki/피드-사진-공개-설정)
 ### [✔️피드 사진 삭제](https://github.com/DevCamp2Flame/FlameTalk_Server/wiki/피드-사진-삭제)
 ### [✔️피드 리스트 조회](https://github.com/DevCamp2Flame/FlameTalk_Server/wiki/피드-리스트-조회)
