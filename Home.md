@@ -18,6 +18,7 @@ http://어쩌구저쩌구
 ### [✔️채팅방 조회](https://github.com/DevCamp2Flame/FlameTalk_Server/wiki/채팅방-조회)
 ### [✔️채팅방 리스트 조회](https://github.com/DevCamp2Flame/FlameTalk_Server/wiki/채팅방-리스트-조회)
 ### [✔️채팅방 수정](https://github.com/DevCamp2Flame/FlameTalk_Server/wiki/채팅방-수정)
+### [✔️오픈 채팅방 프로필 변경](https://github.com/DevCamp2Flame/FlameTalk_Server/wiki/오픈-채팅방-프로필-변경)
 ### [✔️채팅방 닫기](https://github.com/DevCamp2Flame/FlameTalk_Server/wiki/채팅방-닫기)
 ### [✔️채팅방 나가기](https://github.com/DevCamp2Flame/FlameTalk_Server/wiki/채팅방-나가기)
 ### [✔️채팅방 내 파일 리스트 조회](https://github.com/DevCamp2Flame/FlameTalk_Server/wiki/채팅방-내-파일-리스트-조회)
