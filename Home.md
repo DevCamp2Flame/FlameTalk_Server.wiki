@@ -14,7 +14,12 @@ http://어쩌구저쩌구
 --------------
 # 채팅(Chat)
 ### [✔️채팅방 생성](https://github.com/DevCamp2Flame/FlameTalk_Server/wiki/채팅방-생성)
-### [✔️채팅방 정보 조회](https://github.com/DevCamp2Flame/FlameTalk_Server/wiki/채팅방-정보-조회)
+### [✔️채팅방 조회](https://github.com/DevCamp2Flame/FlameTalk_Server/wiki/채팅방-조회)
+### [✔️채팅방 리스트 조회](https://github.com/DevCamp2Flame/FlameTalk_Server/wiki/채팅방-리스트-조회)
+### [✔️채팅방 수정](https://github.com/DevCamp2Flame/FlameTalk_Server/wiki/채팅방-수정)
+### [✔️채팅방 닫기](https://github.com/DevCamp2Flame/FlameTalk_Server/wiki/채팅방-닫기)
+### [✔️채팅방 나가기](https://github.com/DevCamp2Flame/FlameTalk_Server/wiki/채팅방-나가기)
+### [✔️채팅방 내 파일 리스트 조회](https://github.com/DevCamp2Flame/FlameTalk_Server/wiki/채팅방-내-파일-리스트-조회)
 
 ---------------------- 
 # 멤버십(Membership)
