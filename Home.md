@@ -14,6 +14,7 @@ http://어쩌구저쩌구
 --------------
 # 채팅방(Chatroom)
 ### [✔️채팅방 생성](https://github.com/DevCamp2Flame/FlameTalk_Server/wiki/채팅방-생성)
+### [✔️채팅방 입장](https://github.com/DevCamp2Flame/FlameTalk_Server/wiki/채팅방-입장)
 ### [✔️채팅방 조회](https://github.com/DevCamp2Flame/FlameTalk_Server/wiki/채팅방-조회)
 ### [✔️채팅방 리스트 조회](https://github.com/DevCamp2Flame/FlameTalk_Server/wiki/채팅방-리스트-조회)
 ### [✔️채팅방 수정](https://github.com/DevCamp2Flame/FlameTalk_Server/wiki/채팅방-수정)
