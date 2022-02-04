@@ -12,7 +12,7 @@ http://어쩌구저쩌구
 ### [✔️이메일 확인 API](https://github.com/DevCamp2Flame/FlameTalk_Server/wiki/이메일-확인-API)
 
 --------------
-# 채팅(Chat)
+# 채팅(Chatroom)
 ### [✔️채팅방 생성](https://github.com/DevCamp2Flame/FlameTalk_Server/wiki/채팅방-생성)
 ### [✔️채팅방 조회](https://github.com/DevCamp2Flame/FlameTalk_Server/wiki/채팅방-조회)
 ### [✔️채팅방 리스트 조회](https://github.com/DevCamp2Flame/FlameTalk_Server/wiki/채팅방-리스트-조회)
