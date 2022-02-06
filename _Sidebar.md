@@ -6,6 +6,18 @@
     - [토큰 재발급](https://github.com/DevCamp2Flame/FlameTalk_Server/wiki/토큰-재발급)
     - [이메일 확인 API](https://github.com/DevCamp2Flame/FlameTalk_Server/wiki/이메일-확인-API)
 
+- 채팅방(Chatroom)
+
+    - [채팅방 생성](https://github.com/DevCamp2Flame/FlameTalk_Server/wiki/채팅방-생성)
+    - [채팅방 대화상대 초대](https://github.com/DevCamp2Flame/FlameTalk_Server/wiki/채팅방-대화상대-초대)
+    - [채팅방 조회](https://github.com/DevCamp2Flame/FlameTalk_Server/wiki/채팅방-조회)
+    - [채팅방 리스트 조회](https://github.com/DevCamp2Flame/FlameTalk_Server/wiki/채팅방-리스트-조회)
+    - [채팅방 수정](https://github.com/DevCamp2Flame/FlameTalk_Server/wiki/채팅방-수정)
+    - [오픈 채팅방 프로필 변경](https://github.com/DevCamp2Flame/FlameTalk_Server/wiki/오픈-채팅방-프로필-변경)
+    - [채팅방 닫기](https://github.com/DevCamp2Flame/FlameTalk_Server/wiki/채팅방-닫기)
+    - [채팅방 나가기](https://github.com/DevCamp2Flame/FlameTalk_Server/wiki/채팅방-나가기)
+    - [채팅방 내 파일 리스트 조회](https://github.com/DevCamp2Flame/FlameTalk_Server/wiki/채팅방-내-파일-리스트-조회)
+   
 - 멤버십(Membership) - 프로필
 
     - [프로필 생성](https://github.com/DevCamp2Flame/FlameTalk_Server/wiki/프로필-생성)
