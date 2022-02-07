@@ -17,7 +17,13 @@
     - [채팅방 닫기](https://github.com/DevCamp2Flame/FlameTalk_Server/wiki/채팅방-닫기)
     - [채팅방 나가기](https://github.com/DevCamp2Flame/FlameTalk_Server/wiki/채팅방-나가기)
     - [채팅방 내 파일 리스트 조회](https://github.com/DevCamp2Flame/FlameTalk_Server/wiki/채팅방-내-파일-리스트-조회)
-   
+
+- 멤버십(Membership) - 친구
+    - [연락처 친구 추가](https://github.com/DevCamp2Flame/FlameTalk_Server/wiki/연락처-친구-추가)
+    - [친구 추가](https://github.com/DevCamp2Flame/FlameTalk_Server/wiki/친구-추가)
+    - [친구 리스트 조회](https://github.com/DevCamp2Flame/FlameTalk_Server/wiki/친구-리스트-조회)
+    - [친구 관계 수정](https://github.com/DevCamp2Flame/FlameTalk_Server/wiki/친구-관계-수정)
+
 - 멤버십(Membership) - 프로필
 
     - [프로필 생성](https://github.com/DevCamp2Flame/FlameTalk_Server/wiki/프로필-생성)
