@@ -29,9 +29,7 @@ http://어쩌구저쩌구
 ### [✔️연락처 친구 추가](https://github.com/DevCamp2Flame/FlameTalk_Server/wiki/연락처-친구-추가)
 ### [✔️친구 추가](https://github.com/DevCamp2Flame/FlameTalk_Server/wiki/친구-추가)
 ### [✔️친구 리스트 조회](https://github.com/DevCamp2Flame/FlameTalk_Server/wiki/친구-리스트-조회)
-### [✔️친구 숨김 설정](https://github.com/DevCamp2Flame/FlameTalk_Server/wiki/친구-숨김-설정)
-### [✔️친구 차단 설정](https://github.com/DevCamp2Flame/FlameTalk_Server/wiki/친구-차단-설정)
-### [✔️친구에게 보여줄 프로필 설정](https://github.com/DevCamp2Flame/FlameTalk_Server/wiki/친구에게-보여줄-프로필-설정)
+### [✔️친구 관계 수정](https://github.com/DevCamp2Flame/FlameTalk_Server/wiki/친구-관계-수정)
 
 ## 프로필
 ### [✔️프로필 생성](https://github.com/DevCamp2Flame/FlameTalk_Server/wiki/프로필-생성)
