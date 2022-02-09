@@ -10,6 +10,9 @@ http://localhost:8080/api/
 ### [✔️탈퇴](https://github.com/DevCamp2Flame/FlameTalk_Server/wiki/탈퇴)
 ### [✔️토큰 재발급](https://github.com/DevCamp2Flame/FlameTalk_Server/wiki/토큰-재발급)
 ### [✔️이메일 확인 API](https://github.com/DevCamp2Flame/FlameTalk_Server/wiki/이메일-확인-API)
+## 디바이스(Device)
+### [✔️Token 저장](https://github.com/DevCamp2Flame/FlameTalk_Server/wiki/Token-저장)
+### [✔️마지막 메시지 ID 갱신](https://github.com/DevCamp2Flame/FlameTalk_Server/wiki/마지막-메시지-ID-갱신)
 
 --------------
 # 채팅방(Chatroom)
