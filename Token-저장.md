@@ -1,4 +1,4 @@
-# Device token save API
+# Device Token save API
 
 # Request
 ## Method
