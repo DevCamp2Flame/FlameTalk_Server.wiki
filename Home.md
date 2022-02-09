@@ -2,7 +2,7 @@ Welcome to the FlameTalk_Server wiki!
 
 BASE URL
 ============
-http://어쩌구저쩌구
+http://localhost:8080
 --------------
 # 인증(Authentication)
 ### [✔️회원가입](https://github.com/DevCamp2Flame/FlameTalk_Server/wiki/회원가입)
