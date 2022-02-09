@@ -1,4 +1,4 @@
-# CurMaxMessageId save API
+# Device message API
 
 # Request
 ## Method
