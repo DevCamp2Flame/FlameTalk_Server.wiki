@@ -29,7 +29,8 @@ http://localhost:8080/api/
 ---------------------- 
 # 채팅(chat)
 ### [✔️채팅 메시지 송신](https://github.com/DevCamp2Flame/FlameTalk_Server/wiki/채팅-메시지-송신)
-
+# 프레젠스(Presence)
+### [✔️채팅 입/퇴장 기록](https://github.com/DevCamp2Flame/FlameTalk_Server/wiki/채팅-입/퇴장-기록)
 ---------------------- 
 # 멤버십(Membership)
 ## 친구
