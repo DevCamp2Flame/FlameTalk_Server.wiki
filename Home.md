@@ -32,6 +32,7 @@ http://localhost:8080/api/
 ### [✔️채팅 메시지 불러오기](https://github.com/DevCamp2Flame/FlameTalk_Server/wiki/채팅-메시지-불러오기)
 # 프레젠스(Presence)
 ### [✔️채팅 입/퇴장 기록](https://github.com/DevCamp2Flame/FlameTalk_Server/wiki/채팅-입퇴장-기록)
+### [✔️채팅방 접속중인 사용자 보기](https://github.com/DevCamp2Flame/FlameTalk_Server/wiki/채팅방-접속중인-사용자-보기)
 ---------------------- 
 # 멤버십(Membership)
 ## 친구
