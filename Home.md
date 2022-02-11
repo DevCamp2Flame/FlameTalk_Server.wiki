@@ -27,7 +27,7 @@ http://localhost:8080/api/
 ### [✔️채팅방 내 파일 리스트 조회](https://github.com/DevCamp2Flame/FlameTalk_Server/wiki/채팅방-내-파일-리스트-조회)
 
 ---------------------- 
-# 채팅(chat)
+# 채팅(Chat)
 ### [✔️채팅 메시지 송신](https://github.com/DevCamp2Flame/FlameTalk_Server/wiki/채팅-메시지-송신)
 ### [✔️채팅 메시지 불러오기](https://github.com/DevCamp2Flame/FlameTalk_Server/wiki/채팅-메시지-불러오기)
 # 프레젠스(Presence)
