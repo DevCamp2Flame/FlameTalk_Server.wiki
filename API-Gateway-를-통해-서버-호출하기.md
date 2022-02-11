@@ -54,7 +54,7 @@ eureka:
 
 ### auth 서버 환경변수
 ```
-MYSQL_PORT=3306;MYSQL_USER=flame;MYSQL_PASSWORD=flame123!@#;JWT_SECRET=@dkssudgktpdy-durlsms*vmffpdla$xladlqslek!wkf(qnxkremflqslekdyd^rkflz;REDIS_PORT=6379;APP_NAME=[flametalk1.gmail.com](<http://flametalk1.gmail.com/>);APP_PASSWORD=cnrdmzaaebhkqhgh
+MYSQL_PORT=3306;MYSQL_USER=flame;MYSQL_PASSWORD=flame123!@#;JWT_SECRET=@dkssudgktpdy-durlsms*vmffpdla$xladlqslek!wkf(qnxkremflqslekdyd^rkflz;REDIS_PORT=6379;APP_NAME=flametalk1.gmail.com;APP_PASSWORD=cnrdmzaaebhkqhgh
 ```
 혹시 몰라 준비해봤습니다. 그대로 복붙하셔서 intellij 환경 변수 설정에 넣으시면 됩니다.
 
