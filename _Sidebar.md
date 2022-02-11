@@ -6,6 +6,11 @@
     - [토큰 재발급](https://github.com/DevCamp2Flame/FlameTalk_Server/wiki/토큰-재발급)
     - [이메일 확인 API](https://github.com/DevCamp2Flame/FlameTalk_Server/wiki/이메일-확인-API)
 
+- 디바이스(Device)
+
+    - [Token 저장](https://github.com/DevCamp2Flame/FlameTalk_Server/wiki/Token-저장)
+    - [마지막 메시지 ID 갱신](https://github.com/DevCamp2Flame/FlameTalk_Server/wiki/마지막-메시지-ID-갱신)
+
 - 채팅방(Chatroom)
 
     - [채팅방 생성](https://github.com/DevCamp2Flame/FlameTalk_Server/wiki/채팅방-생성)
@@ -17,6 +22,16 @@
     - [채팅방 닫기](https://github.com/DevCamp2Flame/FlameTalk_Server/wiki/채팅방-닫기)
     - [채팅방 나가기](https://github.com/DevCamp2Flame/FlameTalk_Server/wiki/채팅방-나가기)
     - [채팅방 내 파일 리스트 조회](https://github.com/DevCamp2Flame/FlameTalk_Server/wiki/채팅방-내-파일-리스트-조회)
+
+- 채팅(Chat)
+
+    - [채팅 메시지 송신](https://github.com/DevCamp2Flame/FlameTalk_Server/wiki/채팅-메시지-송신)
+    - [채팅 메시지 불러오기](https://github.com/DevCamp2Flame/FlameTalk_Server/wiki/채팅-메시지-불러오기)
+
+- 프레젠스(Presence)
+
+    - [채팅 입/퇴장 기록](https://github.com/DevCamp2Flame/FlameTalk_Server/wiki/채팅-입퇴장-기록)
+    - [채팅방 접속중인 사용자 보기](https://github.com/DevCamp2Flame/FlameTalk_Server/wiki/채팅방-접속중인-사용자-보기)
 
 - 멤버십(Membership) - 친구
     - [연락처 친구 추가](https://github.com/DevCamp2Flame/FlameTalk_Server/wiki/연락처-친구-추가)
