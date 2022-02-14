@@ -18,7 +18,7 @@
 | curMaxMesssageId | String| FCM 에 등록된 Device token. 최대 45자| Y |
 ```json
 {
-  "deviceToken": "eyzf0phEY11111"
+  "curMaxMesssageId": "eyzf0phEY11111"
 }
 ```
 
