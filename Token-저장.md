@@ -11,6 +11,7 @@
 | Method | Parameter | Description |
 |:-------|:----------|:-----|
 |Content-Type|application/json |
+|ACCESS-TOKEN| {access-token} | 토큰 값 |
 
 ## Body
 | Field | Type | Description | Required |
