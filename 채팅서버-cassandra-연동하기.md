@@ -57,17 +57,17 @@ keyspace 는 RDB의 스키마 같은 존재이고 table, data는 같은 개념�
 
 ```sql
 // 기존 동일한 이름의 Keyspace 가 존재한다면 삭제
-drop keyspace test;
+drop keyspace flametalk;
  
 // Keyspace 생성
-CREATE KEYSPACE IF NOT EXISTS test WITH replication =
+CREATE KEYSPACE IF NOT EXISTS flametalk WITH replication =
     {'class':'NetworkTopologyStrategy','datacenter1':1};
  
 // Keyspace 접속
-use test;
+use flametalk;
 ```
 
-Keyspace 이름을 test 로 지정하고 NetworkTopology 전략을 선택하며 replica 1개로 설정합니다. 1개 이상 설정하면 오류로 실행이 되지 않습니다!
+Keyspace 이름을 flametalk 로 지정하고 NetworkTopology 전략을 선택하며 replica 1개로 설정합니다. 1개 이상 설정하면 오류로 실행이 되지 않습니다!
 
 [Cassandra Container DB NoNodeAvailableException](https://stackoverflow.com/questions/63793036/cassandra-container-db-nonodeavailableexception)
 
@@ -78,21 +78,24 @@ Keyspace 이름을 test 로 지정하고 NetworkTopology 전략을 선택하며 
 메시지 데이터 형식 : [채팅서버 구현정보 정리](https://github.com/DevCamp2Flame/FlameTalk_Server/wiki/%EC%B1%84%ED%8C%85-%EA%B5%AC%ED%98%84-%EC%A0%95%EB%B3%B4-%EC%A0%95%EB%A6%AC) 의 채팅 메시지 데이터 참고
 
 1. message_id
-1. sender_id
-1. room_id
-1. contents
-1. created_at
+2. message_type
+3. sender_id
+4. nickname
+5. room_id
+6. contents
+7. file_url
+8. created_at
 
 ```sql
-CREATE TABLE IF NOT EXISTS message (message_id text, sender_id text,
-room_id text, contents text, created_at timestamp, PRIMARY KEY (message_id));
+CREATE TABLE IF NOT EXISTS message (message_id text, message_type text, sender_id text, nickname text, room_id text, contents text, file_url blob, created_at timestamp, PRIMARY KEY (message_id));
 ```
 [Cassandra: text vs varchar](https://stackoverflow.com/questions/17530230/cassandra-text-vs-varchar)
 
 **data 생성**
 
 ```sql
-insert into message (message_id, sender_id, room_id, contents, created_at) values ('1', '1', '1', 'hi', '2015-05-03 13:30:54.234');
+insert into message (message_id, message_type, sender_id, nickname, room_id, contents, created_at) values ('1', 'TALK', '1', 'darom', '1', 'hi', '2015-05-03 13:30:54.234');
+insert into message (message_id, message_type, sender_id, nickname, room_id, file_url, created_at) values ('1', 'TALK', '1', 'darom', '1', 'url', '2015-05-03 13:30:54.234');
 ```
 
 ## 3. spring boot - cassandra 연동하기
@@ -108,13 +111,13 @@ spring:
     data:
     cassandra:
       port: 9042
-      contact-points: 10.99.8.197
+      contact-points: 127.0.0.1
       schemaAction: CREATE_IF_NOT_EXISTS
-      keyspace-name: test
+      keyspace-name: flametalk
       local-datacenter: datacenter1
 ```
 
-docker 로 띄웠기 때문에 contact-points 에 localhost 가 아니라 docker ip 주소를 작성해야 함
+docker 로 띄웠기 때문에 contact-points 에 'localhost' 가 아니라 docker ip 주소를 작성해야 함 or 127.0.0.1
 
 **[윈도우 Docker IP 주소]**
 
@@ -132,8 +135,8 @@ public class CassandraConfig {
   public CqlSessionFactoryBean session() {
  
     CqlSessionFactoryBean session = new CqlSessionFactoryBean();
-    session.setContactPoints("10.99.8.197");
-    session.setKeyspaceName("test");
+    session.setContactPoints("127.0.0.1");
+    session.setKeyspaceName("flametalk");
     session.setLocalDatacenter("datacenter1");
     session.setPort(9042);
  
@@ -187,16 +190,25 @@ public class Message {
   @Column
   @PrimaryKey
   private String message_id;
-   
+  
+  @Column
+  private String message_type;
+
   @Column
   private String sender_id;
- 
+
+  @Column
+  private String nickname;
+
   @Column
   private String room_id;
- 
+
   @Column
   private String contents;
- 
+
+  @Column
+  private String file_url;
+
   @Column
   private LocalDateTime created_at;
 }
@@ -218,7 +230,7 @@ public interface MessageRepository extends CassandraRepository<Message, String> 
 **MessageRepositoryTest.java**
 ```java
 @SpringBootTest({"spring.data.cassandra.port=9042",
-    "spring.data.cassandra.keyspace-name=test"})
+    "spring.data.cassandra.keyspace-name=flametalk"})
 @ExtendWith(SpringExtension.class)
 class MessageRepositoryTest {
  
@@ -228,17 +240,21 @@ class MessageRepositoryTest {
   @Test
   void save() {
     // given
-    String messageId = "2";
-    String contents = "hihi";
-    String roomId = "1";
+    String messageId = "1";
+    String messageType = "ENTER";
     String senderId = "2";
+    String nickname = "darom";
+    String roomId = "3";
+    String contents = "hihi";
     LocalDateTime date = LocalDateTime.now();
- 
+
     Message message = Message.builder()
         .message_id(messageId)
-        .contents(contents)
-        .room_id(roomId)
+        .message_type(messageType)
         .sender_id(senderId)
+        .nickname(nickname)
+        .room_id(roomId)
+        .contents(contents)
         .created_at(date)
         .build();
  
