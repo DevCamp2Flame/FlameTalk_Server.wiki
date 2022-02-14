@@ -52,7 +52,7 @@ eureka:
     register-with-eureka: true # 유레카에 서비스 등록
     fetch-registry: true      # 유레카 서비스 위치
     service-url:
-      defaultZone: <http://localhost:8761/eureka/> # 레지스트리 사본을 로컬로 가져오기
+      defaultZone: http://localhost:8761/eureka/ # 레지스트리 사본을 로컬로 가져오기
 ```
 
 ### auth 서버 환경변수
