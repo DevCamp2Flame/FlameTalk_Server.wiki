@@ -23,11 +23,14 @@ dependencyManagement {
 
 ### Application.java
 
-```yml
+```java
 @EnableDiscoveryClient
+```
 eureka client 임을 알리는 어노테이션 추가
 eureka에 service 등록
+
 application.yml
+```yml
 server:
   port: 8082
  
