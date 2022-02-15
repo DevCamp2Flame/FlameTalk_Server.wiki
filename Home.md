@@ -24,7 +24,6 @@ http://localhost:8080/api/
 ### [✔️오픈 채팅방 프로필 변경](https://github.com/DevCamp2Flame/FlameTalk_Server/wiki/오픈-채팅방-프로필-변경)
 ### [✔️채팅방 닫기](https://github.com/DevCamp2Flame/FlameTalk_Server/wiki/채팅방-닫기)
 ### [✔️채팅방 나가기](https://github.com/DevCamp2Flame/FlameTalk_Server/wiki/채팅방-나가기)
-### [✔️채팅방 내 파일 리스트 조회](https://github.com/DevCamp2Flame/FlameTalk_Server/wiki/채팅방-내-파일-리스트-조회)
 
 ---------------------- 
 # 채팅(Chat)
@@ -64,6 +63,7 @@ http://localhost:8080/api/
 ---------------------- 
 # 파일(File)
 ### [✔️파일 생성](https://github.com/DevCamp2Flame/FlameTalk_Server/wiki/파일-생성)
-### [✔️파일 조회](https://github.com/DevCamp2Flame/FlameTalk_Server/wiki/파일-조회)
+### [✔️파일 상세 조회](https://github.com/DevCamp2Flame/FlameTalk_Server/wiki/파일-조회)
+### [✔️채팅방 내 파일 리스트 조회](https://github.com/DevCamp2Flame/FlameTalk_Server/wiki/채팅방-내-파일-리스트-조회)
 ### [✔️파일 ID로 삭제](https://github.com/DevCamp2Flame/FlameTalk_Server/wiki/파일-ID로-삭제)
 ### [✔️파일 URL로 삭제](https://github.com/DevCamp2Flame/FlameTalk_Server/wiki/파일-URL로-삭제)
