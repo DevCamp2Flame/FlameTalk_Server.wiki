@@ -1,3 +1,6 @@
+- 게이트웨이(API Gateway)
+
+    - [공통 응답](https://github.com/DevCamp2Flame/FlameTalk_Server/wiki/공통-응답)
 - 인증(Authentication)
 
     - [회원가입](https://github.com/DevCamp2Flame/FlameTalk_Server/wiki/회원가입)
