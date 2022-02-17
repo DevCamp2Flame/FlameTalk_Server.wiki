@@ -64,9 +64,6 @@
     - [피드 사진 삭제](https://github.com/DevCamp2Flame/FlameTalk_Server/wiki/피드-사진-삭제)
     - [피드 사진 공개 설정](https://github.com/DevCamp2Flame/FlameTalk_Server/wiki/피드-사진-공개-설정)
 
-- 채팅(Chat)
-    - [채팅 메시지 송신](https://github.com/DevCamp2Flame/FlameTalk_Server/wiki/채팅-메시지-송신)
-
 - 파일(File)
 
     - [파일 생성](https://github.com/DevCamp2Flame/FlameTalk_Server/wiki/파일-생성)
